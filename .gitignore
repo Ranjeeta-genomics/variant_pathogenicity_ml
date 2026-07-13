@@ -1,0 +1,9 @@
+*.RData
+.Rhistory
+.DS_Store
+*.tmp
+
+*.RData
+.Rhistory
+.DS_Store
+*.tmp
